@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinni’s Coffee - Café asiático en Buenos Aires</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Hoja de Estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="inicio" class="h-screen min-h-[600px] bg-cover bg-center flex items-center justify-center text-white" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://placehold.co/1920x1080/F5F5DC/6F4E37?text=Jinni\'s+Coffee');">
+        <div class="text-center p-6">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-4" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Jinni’s Coffee</h1>
+            <p class="text-xl md:text-2xl font-light mb-8" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">Café asiático en el corazón de Buenos Aires</p>
+            <a href="#menu" class="bg-coffee hover:bg-opacity-90 text-white font-semibold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                Ver Menú
+            </a>
+        </div>
+    </section>
+
+    <main class="w-full">
+        <!-- ========== SOBRE NOSOTROS SECTION ========== -->
+        <section id="nosotros" class="py-20 md:py-28 bg-beige/30">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl md:text-4xl font-bold text-coffee mb-6">Sobre Nosotros</h2>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            En Jinni’s Coffee ofrecemos café de especialidad, pastelería artesanal y bebidas únicas de inspiración asiática, como bubble tea, mochi y macarons. Un espacio pensado para disfrutar y relajarse en Buenos Aires.
+                        </p>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/FFFFFF/6F4E37?text=Pastelería+Artesanal" alt="Interior de Jinni's Coffee" class="rounded-lg shadow-custom w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== MENÚ DESTACADO SECTION ========== -->
+        <section id="menu" class="py-20 md:py-28">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-coffee mb-4">Menú Destacado</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Una selección de nuestros favoritos, preparados con los mejores ingredientes.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Item 1: Café -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-custom transition duration-300 hover:transform hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/F5F5DC/6F4E37?text=Café+de+Especialidad" alt="Taza de café de especialidad" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Café de Especialidad</h3>
+                            <p class="text-gray-600">Desde un espresso perfecto hasta un refrescante cold brew. Granos seleccionados y tostados por expertos.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2: Pastelería -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-custom transition duration-300 hover:transform hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/F5F5DC/6F4E37?text=Mochis+y+Macarons" alt="Macarons y mochi" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Pastelería Artesanal</h3>
+                            <p class="text-gray-600">Delicados macarons de sabores únicos y suaves mochis que se deshacen en tu boca.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3: Bubble Tea -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-custom transition duration-300 hover:transform hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/F5F5DC/6F4E37?text=Bubble+Tea" alt="Bubble tea de varios sabores" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Bubble Tea</h3>
+                            <p class="text-gray-600">La bebida taiwanesa que conquista el mundo. Prueba nuestras variedades con té premium y perlas de tapioca.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== UBICACIÓN Y HORARIOS SECTION ========== -->
+        <section id="ubicacion" class="py-20 md:py-28 bg-beige/30">
+            <div class="container mx-auto px-6 max-w-6xl">
+                 <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-coffee mb-4">Visítanos</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="w-full h-96 md:h-full rounded-lg overflow-hidden shadow-custom">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.774438318785!2d-58.4727188847699!3d-34.60986798045785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc7d686f05923%3A0x6b77a063b4b533a!2sMor%C3%B3n%203322%2C%20C1406GVP%20CABA%2C%20Argentina!5e0!3m2!1ses-419!2sus!4v1678886400000!5m2!1ses-419!2sus" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="text-center md:text-left p-4">
+                        <div class="mb-6">
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-2">Dirección</h3>
+                            <p class="text-lg text-gray-600">Morón 3322, 1er Piso, Buenos Aires (CABA) 1406</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-2">Horarios</h3>
+                            <p class="text-lg text-gray-600">Lunes a Sábado de 7 a 17 hs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PEDIDOS Y CONTACTO SECTION ========== -->
+        <section id="pedidos" class="py-20 md:py-28">
+            <div class="container mx-auto px-6 max-w-3xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-coffee mb-6">Pedidos y Contacto</h2>
+                <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                    Hacemos delivery en un radio de 4 cuadras. También podés pedir para take out.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-8 text-lg">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-coffee"><path d="M12.522 10.498a.5.5 0 0 0-.522.5v2a.5.5 0 0 0 .522.5h.004a.5.5 0 0 0 .522-.5v-2a.5.5 0 0 0-.526-.5h-.001ZM9.51 10.498a.5.5 0 0 0-.51.5v2a.5.5 0 0 0 .51.5h.004a.5.5 0 0 0 .51-.5v-2a.5.5 0 0 0-.514-.5h-.001ZM6.5 10.5a.5.5 0 0 0-.5.5v2a.5.5 0 0 0 .5.5h.004a.5.5 0 0 0 .5-.5v-2a.5.5 0 0 0-.504-.5H6.5Zm12.428-3.41a2.52 2.52 0 0 0-2.43-1.874c-1.428 0-2.523.86-2.523 2.126 0 .548.243.99.638 1.34l-.433 1.332a.5.5 0 0 0 .593.638l1.638-.545c.29.075.6.12.92.12.2 0 .4-.02.593-.05l1.638.545a.5.5 0 0 0 .593-.638l-.433-1.332c.395-.35.638-.792.638-1.34 0-1.267-1.095-2.127-2.523-2.127Zm-12.005.187a2.5 2.5 0 0 0-2.426 1.875C3.067 10.42 2 11.488 2 12.754c0 .548.243.99.638 1.34l-.433 1.332a.5.5 0 0 0 .593.638l1.638-.546c.29.076.6.12.92.12.2 0 .4-.02.593-.05l1.638.546a.5.5 0 0 0 .593-.638l-.433-1.332c.395-.35.638-.792.638-1.34 0-1.266-1.095-2.126-2.523-2.126Z"/></svg>
+                        <strong>KakaoTalk:</strong> @jinniscoffee
+                    </div>
+                     <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-coffee"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <strong>Teléfono:</strong> 15-2818-4994
+                    </div>
+                </div>
+
+                <a href="https://wa.me/5491128184994?text=Hola!%20Quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                    <span class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"></path></svg>
+                        Pedir por WhatsApp
+                    </span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-6 mb-6">
+                 <!-- Icono de Instagram -->
+                <a href="https://www.instagram.com/jinnis_coffee" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition duration-300" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                </a>
+                <!-- Puedes agregar más redes sociales aquí -->
+            </div>
+            <p class="text-gray-500">&copy; 2025 Jinni’s Coffee. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
